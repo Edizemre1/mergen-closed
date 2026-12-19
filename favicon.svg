@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Mergen">
+  <defs>
+    <linearGradient id="fg" gradientUnits="userSpaceOnUse" x1="32" y1="17" x2="32" y2="54">
+      <stop offset="0" stop-color="#7CF0DA"/><stop offset="1" stop-color="#2BB89C"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#04060A"/>
+  <g fill="none" stroke="url(#fg)" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 45V27"/>
+    <path d="M32 35L25 29"/><path d="M32 35L39 29"/>
+    <path d="M32 30L27 25"/><path d="M32 30L37 25"/>
+    <path d="M32 27V21"/>
+    <path d="M32 45L26 51"/><path d="M32 45L38 51"/><path d="M32 45V52"/>
+  </g>
+  <g fill="url(#fg)">
+    <circle cx="32" cy="19" r="2.9"/>
+    <circle cx="25" cy="28" r="2.6"/><circle cx="39" cy="28" r="2.6"/>
+    <circle cx="27" cy="24" r="2.3"/><circle cx="37" cy="24" r="2.3"/>
+    <circle cx="26" cy="52" r="1.7"/><circle cx="38" cy="52" r="1.7"/><circle cx="32" cy="53" r="1.7"/>
+  </g>
+</svg>
